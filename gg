@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DERMAHERB™ – Skin &amp; Scalp Treatment Oil</title>
+  <meta name="description" content="A lightweight, plant-based oil blend for scalp and targeted skin areas. Cosmetic product.">
+  <style>
+    :root { --bg:#ffffff; --ink:#0f172a; --muted:#475569; --accent:#0ea5e9; --border:#e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg);}
+    header { position:sticky; top:0; backdrop-filter:saturate(180%) blur(6px); background:rgba(255,255,255,.8); border-bottom:1px solid var(--border);}
+    .wrap { max-width:1100px; margin:0 auto; padding:16px; }
+    .brand { display:flex; gap:8px; align-items:center; font-weight:600; }
+    .grid { display:grid; gap:28px; }
+    @media(min-width:900px){ .grid-2{ grid-template-columns: 1fr 1fr; } }
+    h1{ font-size:clamp(28px,5vw,44px); margin:0; }
+    h2{ font-size:clamp(20px,3vw,28px); margin:0 0 8px 0; }
+    p{ line-height:1.6; color:var(--muted);}
+    .hero{ background:linear-gradient(#f8fafc,#fff); border-bottom:1px solid var(--border);}
+    .badge{ display:inline-flex; align-items:center; gap:8px; border:1px solid var(--border); padding:6px 10px; border-radius:999px; font-size:14px; margin:6px 6px 0 0;}
+    .price{ font-size:24px; font-weight:700; }
+    .btn{ appearance:none; border:none; background:var(--ink); color:#fff; padding:12px 18px; border-radius:12px; cursor:pointer; font-weight:600; }
+    .btn:focus{ outline:2px solid var(--accent); outline-offset:2px; }
+    .card{ border:1px solid var(--border); border-radius:16px; padding:16px; background:#fff; }
+    ul.clean{ list-style:none; padding-left:0; }
+    ul.clean li::marker{ display:none; }
+    .footer{ border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
+    details{ border:1px solid var(--border); border-radius:12px; padding:10px 12px; background:#fff; }
+    details+details{ margin-top:10px; }
+    img.prod{ width:100%; height:auto; border-radius:16px; border:1px solid var(--border); background:#f1f5f9; }
+    small.note{ color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap" style="display:flex; align-items:center; justify-content:space-between;">
+      <div class="brand">DERMAHERB™</div>
+      <nav style="display:flex; gap:16px; font-size:14px;">
+        <a href="#shop">Shop</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#how">How to use</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap grid grid-2" style="padding:40px 16px;">
+        <div>
+          <h1>Skin &amp; Scalp Treatment Oil</h1>
+          <p>A targeted blend of herbal essential oils chosen to help calm visible irritation and support a comfortable, flake‑reduced scalp and skin.</p>
+          <div>
+            <span class="badge">100% plant-based</span>
+            <span class="badge">Fast UK delivery</span>
+            <span class="badge">No synthetic fragrance</span>
+          </div>
+          <div style="margin-top:18px; display:flex; gap:16px; align-items:center;">
+            <button class="btn" onclick="buy()">Add to cart</button>
+            <div class="price">£24.00</div>
+          </div>
+          <small class="note">50 mL • VAT included • Free UK returns</small>
+        </div>
+        <div>
+          <img class="prod" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE1MDAiPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWYyZjciIC8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI0OCIgZmlsbD0iIzZiNzI4MCI+CiAgICBQcm9kdWN0IFBob3RvIFBsYWNlaG9sZGVyCiAgPC90ZXh0Pgo8L3N2Zz4=" alt="DERMAHERB™ Skin &amp; Scalp Treatment Oil bottle placeholder">
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="wrap" style="padding:32px 16px;">
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <div class="card"><h2>Soothes</h2><p>Leaves scalp feeling calmer and more comfortable.</p></div>
+        <div class="card"><h2>Flake care</h2><p>Helps reduce visible flakes with consistent use.</p></div>
+        <div class="card"><h2>Lightweight</h2><p>Absorbs quickly with a subtle herbaceous scent.</p></div>
+      </div>
+    </section>
+
+    <section id="ingredients" style="background:#f8fafc; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="wrap grid grid-2" style="padding:40px 16px;">
+        <div>
+          <h2>Ingredients</h2>
+          <ul class="clean">
+            <li>Caprylic/Capric Triglyceride (MCT)</li>
+            <li>Melaleuca Alternifolia (Tea Tree) Leaf Oil</li>
+            <li>Azadirachta Indica (Neem) Seed Oil</li>
+            <li>Origanum Vulgare (Oregano) Oil</li>
+            <li>Syzygium Aromaticum (Clove) Bud Oil</li>
+            <li>Rosmarinus Officinalis (Rosemary) Leaf Oil</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Why people like it</h2>
+          <p>Lightweight, fast-absorbing carrier oils meet time‑honoured botanicals. Use on the scalp or targeted skin areas as part of your daily routine.</p>
+          <ul>
+            <li>Plant-based oils</li>
+            <li>No synthetic fragrance</li>
+            <li>Everyday routine friendly</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="wrap" style="padding:40px 16px;">
+      <h2>How to use</h2>
+      <p>Apply a thin layer to affected areas 1–2× daily. Avoid eyes. External use only.</p>
+      <div class="card">
+        <strong>Pro tips</strong>
+        <ul>
+          <li>Patch test before first use. Discontinue if irritation occurs.</li>
+          <li>For scalp: massage a few drops into clean, dry scalp. Leave in.</li>
+          <li>For skin: smooth a thin layer over clean, dry skin. Do not apply to broken skin.</li>
+        </ul>
+      </div>
+      <small class="note">Best before 12 months after opening.</small>
+    </section>
+
+    <section id="faq" class="wrap" style="padding:40px 16px;">
+      <h2>FAQ</h2>
+      <details><summary>Is this a medicine?</summary><p>No. This is a cosmetic skin &amp; scalp oil. It is not intended to diagnose, treat, cure, or prevent disease. Consult a healthcare professional for medical concerns.</p></details>
+      <details><summary>Is it suitable for all hair/skin types?</summary><p>It’s a lightweight oil suitable for most skin and scalp types. Patch test first if you’re sensitive to essential oils.</p></details>
+      <details><summary>What size is the bottle?</summary><p>50 mL.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap" style="padding:24px 16px; display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr));">
+      <div><strong>DERMAHERB™</strong><br>Skin &amp; Scalp Treatment Oil • 50 mL</div>
+      <div>
+        <strong>Support</strong><br>
+        <a href="#">Shipping &amp; returns</a><br>
+        <a href="#">Privacy &amp; Terms</a>
+      </div>
+      <div>
+        <strong>Questions?</strong><br>
+        <a href="mailto:sales@example.com">sales@example.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function buy() {
+      // Simple "checkout": opens an email with a prefilled subject/body.
+      const qty = 1;
+      const subject = encodeURIComponent('Order: DERMAHERB™ Oil (50 mL)');
+      const body = encodeURIComponent('Hi, I would like to order ' + qty + ' bottle(s). Please confirm price and delivery.');
+      window.location.href = 'mailto:sales@example.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "DERMAHERB™ Skin & Scalp Treatment Oil",
+    "description": "A lightweight, plant-based cosmetic oil blend for scalp and targeted skin areas.",
+    "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE1MDAiPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWYyZjciIC8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI0OCIgZmlsbD0iIzZiNzI4MCI+CiAgICBQcm9kdWN0IFBob3RvIFBsYWNlaG9sZGVyCiAgPC90ZXh0Pgo8L3N2Zz4=",
+    "brand": {"@type":"Brand","name":"DERMAHERB"},
+    "sku": "DERMAHERB-50ML",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "GBP",
+      "price": "24.00",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+</body>
+</html>
